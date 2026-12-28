@@ -23,19 +23,18 @@
 <body>
 <main>
   <h1>《象棋台球》隐私政策</h1>
-  <p class="meta">更新日期：2026 年 12 月 27 日<br>生效日期：2026 年 12 月 27 日</p>
+  <p class="meta">更新日期：2026 年 12 月 28 日<br>生效日期：2026 年 12 月 28 日</p>
 
   <p>本政策由堇菜（以下简称“我们”）就手机游戏《象棋台球》制定，说明我们如何收集、使用、保存和保护你的个人信息，以及你享有的相关权利。请在使用游戏前阅读本政策。</p>
 
   <h2>一、我们收集和使用哪些信息</h2>
-  <p>《象棋台球》本体是单机游戏，游戏本身不创建独立账号，不收集通讯录、精确位置、相册、麦克风或摄像头信息，也不接入独立的广告 SDK 或数据分析 SDK。</p>
-  <p>为了在 TapTap 渠道提供游戏并完成实名认证、防沉迷要求，游戏接入了 <strong>TapSDK</strong>，使用其中的 TapTap 登录、合规认证/防沉迷能力：</p>
+  <p>《象棋台球》本体是单机游戏，游戏本身不创建独立账号，不收集通讯录、精确位置、相册、麦克风或摄像头信息，也不接入独立的广告 SDK。为了在 TapTap 渠道提供游戏、完成实名认证与防沉迷并保障 SDK 安全运行，游戏接入了 <strong>TapSDK</strong>，使用其中的 TapTap 登录、合规认证/防沉迷，以及随 TapSDK 提供的设备识别与数据统计组件：</p>
   <ul>
     <li>TapTap 账号信息：OpenID、UnionID 及登录所必需的账号资料；</li>
     <li>实名认证与防沉迷信息：由 TapTap 合规认证服务处理的实名认证结果、年龄段、防沉迷状态等；</li>
-    <li>设备与网络信息：设备型号、操作系统版本、网络状态、IP 地址，以及完成上述功能和安全风控所必需的信息。</li>
+    <li>设备与网络信息：系统版本、设备型号、设备 CPU 信息、设备内存信息、网络类型、Wi-Fi 信息、IP 地址、AndroidID、OAID（匿名设备标识符，如设备支持）、GAID（Google 广告标识，仅设备支持 Google 服务时获取）、设备版本、手机样式、传感器列表，以及设备上是否安装 TapTap 客户端等 TapSDK 运行所必需的信息。</li>
   </ul>
-  <p>我们只在获得你对本政策和第三方 SDK 说明的同意后初始化 TapSDK。上述信息用于账号登录、实名认证、防沉迷、网络与账号安全；我们不将其用于广告或营销。TapSDK 对个人信息的处理规则以《TapSDK 隐私政策》为准：<a href="https://developer.taptap.cn/docs/sdk/start/agreement/">https://developer.taptap.cn/docs/sdk/start/agreement/</a>。</p>
+  <p>我们只在获得你对本政策和第三方 SDK 说明的同意后初始化 TapSDK。上述信息用于 TapTap 账号登录、实名认证、防沉迷、设备识别、故障排查、网络与账号安全、数据统计和广告归因，不用于向用户展示个性化广告。TapSDK 对个人信息的处理规则以《TapSDK 隐私政策》为准：<a href="https://developer.taptap.cn/docs/sdk/start/agreement/">https://developer.taptap.cn/docs/sdk/start/agreement/</a>；TapSDK 调用的 OAID SDK 和 Google 广告标识服务说明见下方第三方 SDK 清单。</p>
   <p>游戏本地的棋盘、对局设置等数据只保存在你的设备上，不包含姓名、身份证件号码等身份信息。</p>
 
   <h2>二、设备权限</h2>
@@ -47,15 +46,29 @@
 
   <h2>三、第三方 SDK</h2>
   <table>
-    <tr><th>SDK 名称</th><td>TapSDK（TapTap 登录、合规认证/防沉迷）</td></tr>
+    <tr><th>SDK 名称</th><td>TapSDK（TapTap 登录、合规认证/防沉迷、TapDB 数据统计与设备识别组件）</td></tr>
     <tr><th>提供方</th><td>易玩（上海）网络科技有限公司</td></tr>
-    <tr><th>使用目的</th><td>TapTap 账号登录、实名认证、防沉迷、账号与网络安全</td></tr>
-    <tr><th>处理的信息</th><td>账号标识信息、实名认证/年龄与防沉迷状态、设备型号与操作系统、网络状态、IP 地址及实现上述功能所需的信息</td></tr>
+    <tr><th>使用目的</th><td>TapTap 账号登录、实名认证、防沉迷、设备识别、故障排查、账号与网络安全、数据统计</td></tr>
+    <tr><th>处理的信息</th><td>账号标识信息、实名认证/年龄与防沉迷状态、系统版本、设备型号、CPU 信息、设备内存信息、网络类型、Wi-Fi 信息、IP 地址、AndroidID、OAID（匿名设备标识符）、GAID（Google 广告标识，仅 GMS 设备）、设备版本、手机样式、传感器列表及实现上述功能所需的信息</td></tr>
     <tr><th>隐私政策</th><td><a href="https://developer.taptap.cn/docs/sdk/start/agreement/">TapSDK 隐私政策</a></td></tr>
+  </table>
+  <table>
+    <tr><th>SDK 名称</th><td>移动智能终端补充设备标识统一调用 SDK（OAID SDK，由 TapSDK 调用）</td></tr>
+    <tr><th>提供方</th><td>移动安全联盟（MSA）/ 中国信息通信研究院泰尔终端实验室</td></tr>
+    <tr><th>使用目的</th><td>设备识别、数据统计、安全风控</td></tr>
+    <tr><th>处理的信息</th><td>OAID 及各厂商补充设备标识、设备品牌、设备型号、设备制造商、应用包名及签名</td></tr>
+    <tr><th>隐私政策</th><td><a href="https://www.msa-alliance.cn/col.jsp?id=122">OAID SDK 隐私政策</a></td></tr>
+  </table>
+  <table>
+    <tr><th>SDK 名称</th><td>Google 广告标识服务（GAID，由 TapSDK/TapDB 数据统计组件调用）</td></tr>
+    <tr><th>提供方</th><td>Google LLC</td></tr>
+    <tr><th>使用目的</th><td>设备识别、数据统计、广告归因</td></tr>
+    <tr><th>处理的信息</th><td>Google 广告标识（GAID）、是否限制广告跟踪</td></tr>
+    <tr><th>隐私政策</th><td><a href="https://policies.google.com/privacy">Google 隐私政策</a></td></tr>
   </table>
 
   <h2>四、共享、转让和公开披露</h2>
-  <p>我们不会出售你的个人信息。为完成 TapTap 登录、实名认证和防沉迷，相关信息会由 TapSDK 按照其隐私政策处理；除法律法规要求或你明确同意外，我们不会向其他第三方共享、转让或公开你的个人信息。</p>
+  <p>我们不会出售你的个人信息。为完成 TapTap 登录、实名认证、防沉迷以及设备识别、数据统计和广告归因，相关信息会由 TapSDK 及其调用的 OAID SDK、Google 广告标识服务按照各自隐私政策处理；除法律法规要求或你明确同意外，我们不会向其他第三方共享、转让或公开你的个人信息。</p>
 
   <h2>五、保存期限和地点</h2>
   <p>游戏本体不保存你的身份信息。TapSDK 处理的实名认证与防沉迷信息由 TapTap 按其隐私政策和法律法规要求保存、处理。我们不会将游戏本地数据转移到境外。</p>
